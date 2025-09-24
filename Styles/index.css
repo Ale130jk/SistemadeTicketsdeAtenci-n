@@ -1,0 +1,13 @@
+body{
+    background: #ffe259;
+    background: linear-gradient(to right, #ffa751, #ffe259);
+}
+
+.bg {
+    background-image: url(/img/aa.jpg);
+    background-position:center center;
+    height: 50rem;
+}
+.imgs{
+    width: 20%;
+}
